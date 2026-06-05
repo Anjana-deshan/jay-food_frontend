@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+/* We define our custom street-food brand colors right here! */
+@theme {
+  --color-brand-orange: #FF5A00;
+  --color-brand-dark: #1A1A1A;
+}
